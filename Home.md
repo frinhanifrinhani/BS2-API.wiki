@@ -8,7 +8,7 @@
 
 ### Instalação da API
 
-Os passos abaixo descrevem o que deve ser realizado para instalação da API. Após realizar todos os passos com sucesso a API estará disponível para que seus recursos sejam consumidos. 
+Os passos abaixo descrevem o que deve ser realizado para instalação da API. Após realizar todos os passos com sucesso, a API estará disponível para que seus recursos sejam consumidos. 
 
 Na sessão [Recursos](https://github.com/frinhanifrinhani/BS2-API/wiki/Recursos) estão disponíveis os dados de acesso a API. 
 
