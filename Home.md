@@ -12,7 +12,7 @@ Os passos abaixo descrevem o que deve ser realizado para instalação da API. Ap
 
 Na sessão [Recursos](https://github.com/frinhanifrinhani/BS2-API/wiki/Recursos) estão disponíveis os dados de acesso a API. 
 
-Através do terminal do seu sistema operacional navegue até algum diretório onde pretende clonar a API.
+Através do terminal do seu sistema operacional navegue até algum diretório onde pretenda clonar a API.
 
 Execute o comando: <p>
 `git clone https://github.com/frinhanifrinhani/BS2-API.git` 
