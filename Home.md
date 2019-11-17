@@ -10,7 +10,7 @@
 
 Os passos abaixo descrevem o que deve ser realizado para instalação da API, após realizar todos os passos com sucesso a API estará disponível para que seus recursos sejam consumidos. 
 
-Na sessão Recursos se encontras os dados de acesso a API. 
+Na sessão [Recursos](https://github.com/frinhanifrinhani/BS2-API/wiki/Recursos) estão disponíveis os dados de acesso a API. 
 
 Através do terminal do seu sistema operacional navegue até algum diretório onde pretende clonar a API.
 
