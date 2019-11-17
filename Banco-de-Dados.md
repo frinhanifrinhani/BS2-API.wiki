@@ -14,7 +14,7 @@ DB_HOST=127.0.0.1 <br>
 DB_PORT=3306 <br>
 DB_DATABASE=bs2 <br>
 DB_USERNAME=root <br>
-DB_PASSWORD=SUA_SENHA <br>
+DB_PASSWORD=_SUA_SENHA_ <br>
 
 Abra no terminal em /BS2-API/api. <p>
 
