@@ -1,6 +1,6 @@
 ### Banco de Dados
 
-As tabelas da base de dados da API são criadas através de migrations e populada pelas seeds, os comandos a seguir são responsáveis por isso.
+As tabelas da base de dados da API são criadas através de migrations e populadas pelas seeds, os comandos a seguir são responsáveis por isso.
 
 **OBS**: Crie uma base de dados no seu banco de dados, com o nome bs2.
 
